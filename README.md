@@ -201,7 +201,7 @@ Products support sui
 - [bluemove](https://dex.bluemove.net) uni-v2
 - [bayswap](https://bayswap.io) uni-v2
 - [interest](https://www.interestprotocol.com/dapp/swap) uni-v2
-- [SwapRoute](https://botshelfvampire.github.io/sui/) - Non-custodial Sui swaps routed through the Cetus Aggregator, with a disclosed 0.25% fee.
+- [SwapRoute](https://botshelfvampire.com/sui/) - Non-custodial Sui swaps routed through the Cetus Aggregator, with a disclosed 0.25% fee.
 
 #### other defi
 - [typus](https://typus.finance/vault/)
